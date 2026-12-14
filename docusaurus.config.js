@@ -125,6 +125,12 @@ const config = {
             label: 'Pricing',
           },
           {
+            href: 'https://fluxnative.app',
+            position: 'right',
+            className: 'header-link',
+            label: 'FluxNative',
+          },
+          {
             href: 'https://docs.fluxbuilder.com',
             position: 'right',
             className: 'header-link active',
@@ -152,6 +158,15 @@ const config = {
           width: 160,
           height: 36,
         },
+        links: [
+          {
+            title: 'From the FluxBuilder team',
+            items: [
+              { label: 'FluxNative', href: 'https://fluxnative.app' },
+              { label: 'FluxNative for WordPress', href: 'https://fluxnative.app/wordpress' },
+            ],
+          },
+        ],
         copyright: `Copyright © ${new Date().getFullYear()} <a href="https://inspireui.com">InspireUI Ltd.</a>`, // You can also put own HTML here
       }, 
 
